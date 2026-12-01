@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-cormorant-sc), "Cormorant SC", Georgia, serif;
+  --font-serif: var(--font-cormorant-garamond), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-lato), "Lato", system-ui, -apple-system, sans-serif;
+
+  --color-cream: #F9F3EA;
+  --color-beige: #EFE8DC;
+  --color-ivory-card: #FFFDF8;
+  --color-taupe-border: #D9CFBF;
+  --color-emerald-btn: #173D33;
+  --color-emerald-mid: #0F3D32;
+  --color-forest-dark: #0B2A23;
+  --color-slate-green: #4A5B55;
+  --color-taupe-muted: #8C8272;
+  --color-gold: #C6A36B;
+  --color-champagne: #E6D3AF;
+  --color-champagne-light: #F6EEDF;
+  --color-bronze: #A8854F;
+  --color-sage-tint: #DCE5DF;
+}
+
+:root {
+  --bg: #F9F3EA;
+  --fg: #0B2A23;
+}
+
+html,
+body {
+  background-color: #F9F3EA;
+  color: #0B2A23;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(198, 163, 107, 0.28);
+  color: #0B2A23;
+}
+
+.font-display {
+  font-family: var(--font-cormorant-sc), "Cormorant SC", Georgia, serif;
+}
+
+.font-editorial {
+  font-family: var(--font-cormorant-garamond), "Cormorant Garamond", Georgia, serif;
+}
+
+.font-ui {
+  font-family: var(--font-lato), "Lato", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
